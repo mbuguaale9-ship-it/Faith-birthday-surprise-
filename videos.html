@@ -1,0 +1,59 @@
+<!DOCTYPE html> <html lang="en"> <head> 
+    <meta charset="UTF-8"> <meta 
+    name="viewport" 
+    content="width=device-width, 
+    initial-scale=1.0"> <title>Faith's 
+    Special Moments ❤️</title> <link 
+    rel="stylesheet" href="style.css">
+</head> <body> <div class="background"> 
+    <main class="home videos-page">
+        <p class="small-title"> MOMENTS 
+            WORTH REMEMBERING ✨
+        </p> <h1>Special Moments</h1> 
+        <h2>For Faith ❤️</h2> <p 
+        class="message">
+            Some memories are better 
+            experienced than described. 
+            Here are a few moments made 
+            just for you.
+        </p> <!-- Video uploader --> <label 
+        for="videoInput" 
+        class="upload-button">
+            🎥 Add Videos </label> <input 
+            type="file" id="videoInput" 
+            accept="video/*" multiple 
+            hidden
+        >
+        <!-- Video gallery --> <div 
+        id="videoGallery" 
+        class="video-gallery"></div> 
+        <button onclick="goBack()">
+            ← Back </button> </main> </div> 
+<script> const videoInput = 
+document.getElementById("videoInput"); 
+const videoGallery = 
+document.getElementById("videoGallery"); 
+videoInput.addEventListener("change", 
+function() {
+    const files = Array.from(this.files); 
+    files.forEach(file => {
+        const videoURL = 
+        URL.createObjectURL(file); const 
+        moment = 
+        document.createElement("div"); 
+        moment.className = "video-card"; 
+        moment.innerHTML = `
+            <video controls playsinline> 
+                <source src="${videoURL}" 
+                type="${file.type}"> Your 
+                browser does not support 
+                video playback.
+            </video> <p>${file.name}</p> `; 
+        videoGallery.appendChild(moment);
+    });
+});
+function goBack() { window.location.href = 
+    "surprise.html";
+}
+</script> </body>
+</html>

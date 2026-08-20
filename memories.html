@@ -1,0 +1,55 @@
+<!DOCTYPE html> <html lang="en"> <head> 
+    <meta charset="UTF-8"> <meta 
+    name="viewport" 
+    content="width=device-width, 
+    initial-scale=1.0"> <title>Faith's 
+    Memories ❤️</title> <link 
+    rel="stylesheet" href="style.css">
+</head> <body> <div class="background"> 
+    <main class="home memories-page">
+        <p class="small-title"> BEAUTIFUL 
+            MOMENTS ✨
+        </p> <h1>sweet memories</h1> <h2>For 
+        Faith ❤️</h2> <p class="message">
+            Every picture holds a moment 
+            worth remembering.
+        </p> <!-- Photo uploader --> <label 
+        for="photoInput" 
+        class="upload-button">
+            📸 Add Photos </label> <input 
+            type="file" id="photoInput" 
+            accept="image/*" multiple 
+            hidden
+        >
+        <!-- Gallery --> <div id="gallery" 
+        class="gallery"></div> <button 
+        onclick="goBack()">
+            ← Back </button> </main> </div> 
+<script> const photoInput = 
+document.getElementById("photoInput"); 
+const gallery = 
+document.getElementById("gallery"); 
+photoInput.addEventListener("change", 
+function() {
+    const files = Array.from(this.files); 
+    files.forEach(file => {
+        const reader = new FileReader(); 
+        reader.onload = function(event) {
+            const memory = 
+            document.createElement("div"); 
+            memory.className = "memory"; 
+            memory.innerHTML = `
+                <img 
+                src="${event.target.result}" 
+                alt="Memory"> 
+                <p>${file.name}</p>
+            `; gallery.appendChild(memory);
+        };
+        reader.readAsDataURL(file);
+    });
+});
+function goBack() { window.location.href = 
+    "surprise.html";
+}
+</script> </body>
+</html>

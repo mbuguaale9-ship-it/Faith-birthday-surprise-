@@ -1,0 +1,74 @@
+<!DOCTYPE html> <html lang="en"> <head> 
+    <meta charset="UTF-8"> <meta 
+    name="viewport" 
+    content="width=device-width, 
+    initial-scale=1.0"> <title>For Faith 
+    ❤️</title> <link rel="stylesheet" 
+    href="style.css">
+</head> <body> <div 
+class="final-background">
+    <div class="sparkle sparkle1">✦</div> 
+    <div class="sparkle sparkle2">✧</div> 
+    <div class="sparkle sparkle3">✦</div> 
+    <div class="sparkle sparkle4">✧</div> 
+    <main class="final-content">
+        <p class="final-small"> FAITH, 
+            THERE'S ONE LAST THING...
+        </p> <div id="giftBox" 
+        class="gift-box">
+            🎁 </div> <h1 id="openingText"> 
+            A little surprise<br> just for 
+            you ❤️
+        </h1> <button id="openButton" 
+        onclick="openGift()">
+            ✨ OPEN YOUR HEART ✨ </button> 
+        <section id="reveal" 
+        class="reveal">
+            <h2> Happy Sweet 16, FAITH ❤️ 
+            </h2> <div class="photo-frame">
+                <div 
+                class="photo-placeholder">
+                    Your special photo 
+                </div>
+            </div> <p> Today isn't just 
+                another birthday. It's the 
+                beginning of another 
+                beautiful chapter in your 
+                life.
+            </p> <p> May this new chapter 
+                bring you happiness, 
+                unforgettable memories, 
+                laughter, and countless 
+                reasons to smile.
+            </p> <p> Keep shining, keep 
+                dreaming, and never forget 
+                how special you are.
+            </p> <p class="ending"> This is 
+                only the beginning of your 
+                beautiful memories. ❤️
+            </p> <button 
+            onclick="goBack()">
+                ← Back to Your Memories 
+            </button>
+        </section> </main> </div> <script> 
+function openGift() {
+    const gift = 
+    document.getElementById("giftBox"); 
+    const text = 
+    document.getElementById("openingText"); 
+    const button = 
+    document.getElementById("openButton"); 
+    const reveal = 
+    document.getElementById("reveal"); 
+    gift.classList.add("opened"); 
+    text.classList.add("hide"); 
+    button.classList.add("hide"); 
+    setTimeout(function() {
+        reveal.classList.add("show");
+    }, 900);
+}
+function goBack() { window.location.href = 
+    "surprise.html";
+}
+</script> </body>
+</html>

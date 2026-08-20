@@ -1,0 +1,164 @@
+* { margin: 0; padding: 0; box-sizing: 
+    border-box;
+}
+body { font-family: Georgia, serif; color: 
+    white; min-height: 100vh; overflow: 
+    hidden;
+}
+.background { min-height: 100vh; display: 
+    flex; justify-content: center; 
+    align-items: center; text-align: 
+    center; background:
+        radial-gradient(circle at top, 
+        #5c172d, transparent 45%),
+        linear-gradient(135deg, #080308, 
+        #210912, #080308);
+    position: relative;
+}
+.home { width: 90%; max-width: 500px; 
+    padding: 30px; animation: appear 2s 
+    ease;
+}
+.small-title { font-family: Arial, 
+    sans-serif; font-size: 11px; 
+    letter-spacing: 4px; opacity: 0.7; 
+    margin-bottom: 25px;
+}
+h1 { font-size: 48px; font-weight: normal; 
+    margin-bottom: 8px;
+}
+h2 { font-size: 22px; font-weight: normal; 
+    font-style: italic; margin-bottom: 
+    25px;
+}
+.message { font-size: 16px; line-height: 
+    1.8; opacity: 0.8; margin-bottom: 35px;
+}
+button { border: 1px solid 
+    rgba(255,255,255,0.5); background: 
+    rgba(255,255,255,0.08); color: white; 
+    padding: 15px 28px; border-radius: 
+    30px; font-size: 15px; cursor: pointer; 
+    backdrop-filter: blur(10px); 
+    transition: 0.3s;
+}
+button:hover { background: 
+    rgba(255,255,255,0.2); transform: 
+    scale(1.05);
+}
+.menu { display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 12px; margin-top: 45px;
+}
+.menu div { padding: 15px; border: 1px 
+    solid rgba(255,255,255,0.15); 
+    border-radius: 15px; background: 
+    rgba(255,255,255,0.05);
+}
+.menu span { display: block; margin-top: 
+    7px; font-size: 13px; opacity: 0.8;
+}
+.hearts { position: absolute; font-size: 
+    80px; opacity: 0.08; top: 10%; left: 
+    10%; animation: float 5s infinite 
+    ease-in-out;
+}
+.heart2 { top: 70%; left: 80%; font-size: 
+    60px;
+}
+.heart3 { top: 25%; left: 80%; font-size: 
+    40px;
+}
+@keyframes float { 0%, 100% { transform: 
+        translateY(0);
+    }
+    50% { transform: translateY(-25px);
+    }
+}
+@keyframes appear { from { opacity: 0; 
+        transform: translateY(30px);
+    }
+    to { opacity: 1; transform: 
+        translateY(0);
+    }
+}
+/* MEMORY GALLERY */ .memories-page { 
+    max-width: 700px;
+}
+.upload-button { display: inline-block; 
+    padding: 14px 25px; border: 1px solid 
+    rgba(255,255,255,0.4); border-radius: 
+    30px; background: 
+    rgba(255,255,255,0.08); cursor: 
+    pointer; margin-bottom: 25px; 
+    transition: 0.3s;
+}
+.upload-button:hover { background: 
+    rgba(255,255,255,0.18); transform: 
+    scale(1.05);
+}
+.gallery { display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px; margin-bottom: 30px;
+}
+.memory { background: 
+    rgba(255,255,255,0.06); border: 1px 
+    solid rgba(255,255,255,0.12); 
+    border-radius: 15px; padding: 8px; 
+    overflow: hidden;
+}
+.memory img { width: 100%; height: 150px; 
+    object-fit: cover; border-radius: 10px;
+}
+.memory p { font-family: Arial, sans-serif; 
+    font-size: 11px; opacity: 0.7; margin: 
+    8px; word-break: break-word;
+}
+/* SPECIAL MOMENTS */ .videos-page { 
+    max-width: 700px;
+}
+.video-gallery { display: grid; 
+    grid-template-columns: 1fr; gap: 20px; 
+    margin-bottom: 30px;
+}
+.video-card { padding: 10px; border-radius: 
+    18px; background: 
+    rgba(255,255,255,0.06); border: 1px 
+    solid rgba(255,255,255,0.12);
+}
+.video-card video { width: 100%; 
+    max-height: 350px; border-radius: 12px; 
+    display: block;
+}
+.video-card p { font-family: Arial, 
+    sans-serif; font-size: 12px; opacity: 
+    0.7; margin: 10px 5px 3px; word-break: 
+    break-word;
+}
+/* LARGE BIRTHDAY LETTER */ .letter-card { 
+    background: rgba(255, 255, 255, 0.08); 
+    border: 1px solid rgba(255, 255, 255, 
+    0.18); border-radius: 22px; padding: 
+    35px 25px; margin: 30px 0 35px; 
+    text-align: center;
+}
+.letter-card h3 { font-family: Georgia, 
+    "Times New Roman", serif; font-size: 
+    32px; font-weight: normal; 
+    margin-bottom: 30px;
+}
+.letter-card p { font-family: Georgia, 
+    "Times New Roman", serif; font-size: 
+    20px; line-height: 1.9; margin-bottom: 
+    22px;
+}
+.letter-icon { font-size: 48px; 
+    margin-bottom: 20px;
+}
+.sweet16 { font-size: 27px !important; 
+    font-weight: bold; line-height: 1.5 
+    !important;
+}
+.signature { font-size: 20px !important; 
+    font-style: italic; margin-top: 30px;
+}
